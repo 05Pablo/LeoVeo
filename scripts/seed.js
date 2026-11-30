@@ -14,6 +14,7 @@ const USERS = [
 ];
 
 const WORKS = [
+  { title: 'Anatomia de un Farsante', type: 'pelicula', creator: 'Alberto', year: 2026, genres: 'drama', synopsis: '-' },
   { title: 'Dune', type: 'libro', creator: 'Frank Herbert', year: 1965, genres: ['ciencia ficción', 'aventura'], synopsis: 'Paul Atreides llega a Arrakis, el planeta desierto del que depende todo el universo conocido.' },
   { title: 'Cien años de soledad', type: 'libro', creator: 'Gabriel García Márquez', year: 1967, genres: ['realismo mágico', 'drama'], synopsis: 'La historia de la familia Buendía a lo largo de siete generaciones en Macondo.' },
   { title: 'El nombre de la rosa', type: 'libro', creator: 'Umberto Eco', year: 1980, genres: ['misterio', 'histórica'], synopsis: 'Una serie de muertes en una abadía benedictina del siglo XIV.' },
@@ -27,6 +28,8 @@ const WORKS = [
 ];
 
 const REVIEWS = [
+  ['lucia', 'Anatomia de un Farsante', 5, 'Pelos como escarpias!!!!', 'Sin duda una obra que sabe como mantener la tensión en el cuerpo de uno hasta e final, gran obra de autor'],
+  ['marcos', 'Anatomia de un Farsante', 5, 'Nominada Oscar 100%', 'Veremos que tal es la secuela...'],
   ['lucia', 'Cien años de soledad', 5, 'Una obra maestra', 'Cada página es una sorpresa. La prosa de García Márquez es hipnótica.'],
   ['marcos', 'Dune', 5, 'La biblia de la ciencia ficción', 'Política, ecología y religión en un mismo libro. Imprescindible.'],
   ['lucia', 'Dune', 4, 'Exigente pero merece la pena', 'Cuesta entrar en el universo, pero luego no puedes soltarlo.'],
